@@ -1,21 +1,9 @@
 # FileOrganizer
 
-**TODO: Add description**
+This project is a file organizer built in Elixir using the GenServer OTP behavior.
 
-## Installation
+Given a directory containing files of various types, the application automatically organizes them by file extension. For each unique extension, it creates a corresponding subdirectory within the input directory and moves all matching files into that folder.
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `file_organizer` to your list of dependencies in `mix.exs`:
+For example, files with the .txt extension are moved into a txt/ directory, while .jpg files are moved into a jpg/ directory, resulting in a cleaner and more structured file system organization.
 
-```elixir
-def deps do
-  [
-    {:file_organizer, "~> 0.1.0"}
-  ]
-end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/file_organizer>.
 
